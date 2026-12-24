@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "shieldsmash",
+  "version": "1.0.0",
+  "name": "ShieldSmash",
+  "description": "Beim Fallen: Axt bricht das Schild, im selben Tick schlägt der Mace.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.shieldsmash.ShieldSmashClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
